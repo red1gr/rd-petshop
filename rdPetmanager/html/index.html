@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pet Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="menu" id="petMenu">
+       <img class="top-right-logo" src="images/rd.png">
+        <img class="pet-image" id="petImage" src="">
+        <div class="divider"></div>
+        <h1 id="petname"></h1>
+        <i id="renamePetBtn" class="fa fa-pencil-square-o" style="position:absolute; top:15px; right:310px; font-size:24px; cursor:pointer;"></i> 
+    </div>
+
+<div class="button-container">
+    <button id="wakeUpBtn" class="pet-btn wakeup">🐾 Wake Up</button>
+    <button id="sendHomeBtn" class="pet-btn sendhome">🏠 Send Home</button>
+    <button id="dogSitBtn" class="circle-button">
+        <i class="fa-solid fa-shield-dog"></i>
+    </button>
+    <button id="MapBtn" class="circle-button map">
+        <i class="fa-solid fa-location-dot"></i>
+    </button>
+    <button id="carBtn" class="circle-button car">
+        <i class="fa-solid fa-car"></i>
+    </button>
+    <button id="carryBtn" class="circle-button carry">
+        <i class="fa-solid fa-people-carry-box"></i>
+    </button>
+</div>
+
+<video id="menuVideo" width="200" height="200" muted autoplay loop style="display: none;" class="video-box">
+    <source src="images/videos/petsystem.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+    <script src="script.js"></script>
+</body>
+</html>

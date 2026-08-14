@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.menu {
+    position: absolute;
+    top: 40%;
+    right: 15%;
+    width: 300px;
+    height: 500px;
+    padding: 20px;
+    background-color: rgba(40, 40, 40, 0.95);
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    display: none;
+    opacity: 0;
+    transform: scale(0.8) rotateZ(-3deg);
+}
+
+.menu.show {
+    display: block;
+    animation: fancyPop 0.8s ease-out forwards;
+}
+
+.menu h1 {
+  position: absolute;
+  margin: 0;
+  top: 10px;
+  left: 10%;
+  font-size: 22px;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 0 0 10px rgb(255, 255, 255);
+}
+
+@keyframes fancyPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.8) rotateZ(-3deg);
+    }
+    40% {
+        transform: scale(1.05) rotateZ(2deg);
+    }
+    70% {
+        transform: scale(0.98) rotateZ(-1deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotateZ(0deg);
+    }
+}
+
+.pet-image {
+    position: absolute;
+    top: -80px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    z-index: 10;
+}
+
+.divider {
+  position: absolute;
+  margin: 90px auto 10px auto; 
+  top: -35px;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #ffffff80, transparent);
+  border-radius: 1px;
+}
+
+#renamePetBtn:hover {
+    color: #00ffea;
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+
+.top-right-logo {
+    position: absolute;
+    top: -40px;
+    right: -20px;
+    width: 100px;   
+    height: 100px;
+    object-fit: contain;
+    z-index: 20;
+    opacity: 0.9;
+    animation: breathingLogo 5s ease-in-out infinite;
+}
+
+@keyframes breathingLogo {
+    0% {
+        transform: scale(1);  
+        opacity: 0.9;         
+    }
+    50% {
+        transform: scale(1.2);  
+        opacity: 1.3;              
+    }
+    100% {
+        transform: scale(1);  
+        opacity: 0.9;       
+    }
+}
+
+.button-container {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.pet-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.pet-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+.wakeup {
+  position: absolute;
+  background: linear-gradient(135deg, #00FFA3, #007F5F);
+  color: white;
+  left: 1300px;
+  top: -150px;
+  width: 150px;
+}
+
+.sendhome {
+  position: absolute;
+  background: linear-gradient(135deg, #FF6A00, #D90000);
+  color: white;
+  left: 1470px;
+  top: -150px;
+}
+
+.circle-button {
+    position: absolute;
+    top: -280px;
+    right: 490px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0085FF, #00C9FF);
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.circle-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(0,255,255,0.5);
+}
+
+.circle-button.map {
+    right: 340px; 
+    background: linear-gradient(135deg, #FF007F, #FF80BF); 
+}
+
+.circle-button.map:hover {
+    box-shadow: 0 0 15px rgba(255, 0, 128, 0.5);
+}
+
+.circle-button.car {
+    top: -390px; 
+    right: 490px; 
+    background: linear-gradient(135deg, #FFD700, #FFA500); 
+}
+
+.circle-button.car:hover {
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5); 
+}
+
+.circle-button.carry {
+    right: 340px; 
+    top: -390px;  
+    background: linear-gradient(135deg, #9D00FF, #FF00C8); 
+}
+
+.circle-button.carry:hover {
+    box-shadow: 0 0 15px rgba(152, 38, 245, 0.925); 
+}
+
+.video-box {
+    position: absolute;
+    bottom: 430px; 
+    left: 76%;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 150px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    z-index: 100;
+    object-fit: cover;
+}
