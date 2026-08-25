@@ -1,4 +1,4 @@
-# RD-PETSHOP
+# RD-PETSHOP SCRIPT
 
 [![GitHub issues](https://img.shields.io/github/issues/red1gr/rd-petshop?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/rd-petshop/issues)
 [![GitHub license](https://img.shields.io/github/license/red1gr/rd-petshop?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
