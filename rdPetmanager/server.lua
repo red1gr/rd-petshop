@@ -26,6 +26,7 @@ RegisterNetEvent("pet:updateDogName", function(newName)
     local src = source
     local xPlayer = QBCore.Functions.GetPlayer(src)
     if not xPlayer then return end
+    if type(newName) ~= "string" or #newName < 1 or #newName > 8 then return end
 
     local identifier = xPlayer.PlayerData.citizenid
 

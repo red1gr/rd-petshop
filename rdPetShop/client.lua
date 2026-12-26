@@ -274,7 +274,7 @@ RegisterNUICallback("buyAnimal", function(data, cb)
 
     local label = data.label or "Animal"
     local model = data.model
-    local price = data.price
+    local price = tonumber(data.price) or 0 -- for display only, the server sets the real price
 
     CreateThread(function()
         local result = exports["qb-input"]:ShowInput({
@@ -289,18 +289,20 @@ RegisterNUICallback("buyAnimal", function(data, cb)
                 header = "Name your pet",
                 submitText = "Submit",
                 cancelText = "Cancel",
-                input = "Please enter a name for your new " .. label .. ":",
+                inputs = {
+                    { type = "text", name = "petName", text = "Name for your " .. label, isRequired = true },
+                },
             })
 
-            if nameResult then
-                local petName = nameResult.input
+            if nameResult and nameResult.petName then
+                local petName = nameResult.petName
 
                 if #petName > 8 then
                     QBCore.Functions.Notify("The name is too long! It should be less than 8 characters.", "error")
                     return
                 end
 
-                TriggerServerEvent('petshop:buyAnimal', model, petName, price)
+                TriggerServerEvent('petshop:buyAnimal', model, petName)
             else
                 QBCore.Functions.Notify("You must enter a name to buy the pet.", "error")
             end
